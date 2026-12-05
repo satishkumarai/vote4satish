@@ -357,7 +357,22 @@
     *,*::before,*::after{transition:none !important;animation:none !important;}
     .logo-card:hover,.repo-card:hover{transform:none;}
   }
-</style>
+
+/* Full-width award recognition letter */
+.moment-card.award-letter-full {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 100%;
+}
+
+.moment-card.award-letter-full img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+\n</style>
 </head>
 <body>
 
@@ -438,7 +453,7 @@
     <p class="moment-sub">The trophy arrived in December 2026. Holding it brought back September 2024, when I started Snowflake Chronicles to share what I learn along the way.</p>
 
     <div class="moment-grid">
-      <figure class="moment-card">
+      <figure class="moment-card award-letter-full">
   <img src="award-letter.jpg" width="1200" height="1500" loading="lazy"
        alt="Congratulatory letter to Satish from Elsa Mayer, Director, Community at Snowflake, on being named the Open Source Impact winner in APJ">
   <figcaption>
