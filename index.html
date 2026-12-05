@@ -252,6 +252,39 @@
   .repo-title{font-size:15px;font-weight:700;color:var(--ice-deep);display:flex;align-items:center;justify-content:space-between;gap:8px;}
   .repo-desc{font-size:14px;color:var(--ink-soft);line-height:1.55;}
 
+  .repo-tag{
+    display:inline-block;
+    align-self:flex-start;
+    padding:5px 10px;
+    border-radius:999px;
+    background:#EAF7FC;
+    color:#0879AE;
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:1px;
+  }
+  .repo-card:focus-visible{
+    outline:3px solid var(--ice-deep);
+    outline-offset:4px;
+  }
+  .repo-card .repo-title{
+    line-height:1.5;
+    overflow-wrap:anywhere;
+  }
+  .repo-card .repo-desc{
+    margin-top:2px;
+  }
+  .repo-card .repo-arrow{
+    flex-shrink:0;
+    font-size:18px;
+  }
+  @media(max-width:560px){
+    .projects-block{margin-top:36px;}
+    .repo-card{padding:18px;}
+    .projects-block h3{font-size:19px;}
+  }
+
+
   /* ---------- THANK YOU & ABOUT AWARD ---------- */
   .thanks-section{background:#fff;padding:56px 32px;border-top:1px solid #E4EEF3;border-bottom:1px solid #E4EEF3;}
   .thanks-inner{max-width:680px;margin:0 auto;text-align:center;}
@@ -473,27 +506,77 @@
 
     </div>
 
+
     <div class="projects-block">
-      <h3>Featured open-source repositories</h3>
-      <p class="projects-sub">Production-ready blueprints and governance utilities built for the Snowflake community</p>
+      <h3>Selected open-source projects</h3>
+      <p class="projects-sub">
+        A few examples of the Snowflake engineering work I document and share.
+      </p>
+
       <div class="repo-grid">
-        <a class="repo-card" href="https://github.com/satishkumarai/snowflake-finops-framework" target="_blank" rel="noopener">
-          <div class="repo-title"><span>snowflake-finops-framework</span><span>↗</span></div>
-          <div class="repo-desc">Native Snowflake Cost Intelligence Platform blueprint with automated credit tracking, anomaly alerts, and FinOps dashboards.</div>
+
+        <a class="repo-card"
+           href="https://github.com/satishkumarai/snowflake-finops-framework"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Explore Snowflake FinOps Framework on GitHub">
+          <span class="repo-tag">FINOPS</span>
+          <span class="repo-title">
+            <span>snowflake-finops-framework</span>
+            <span class="repo-arrow" aria-hidden="true">↗</span>
+          </span>
+          <span class="repo-desc">
+            Native Snowflake Cost Intelligence Platform blueprint covering
+            credit tracking, cost visibility, anomaly alerts and FinOps dashboards.
+          </span>
         </a>
-        <a class="repo-card" href="https://github.com/satishkumarai/snowflake-governed-ai-agent-platform" target="_blank" rel="noopener">
-          <div class="repo-title"><span>snowflake-governed-ai-agent-platform</span><span>↗</span></div>
-          <div class="repo-desc">Reference architecture for building governed Cortex AI agents with RBAC, guardrails, and auditability.</div>
+
+        <a class="repo-card"
+           href="https://github.com/satishkumarai/snowflake-governed-ai-agent-platform"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Explore Snowflake Governed AI Agent Platform on GitHub">
+          <span class="repo-tag">CORTEX AI</span>
+          <span class="repo-title">
+            <span>snowflake-governed-ai-agent-platform</span>
+            <span class="repo-arrow" aria-hidden="true">↗</span>
+          </span>
+          <span class="repo-desc">
+            Reference architecture for governed Cortex AI agents,
+            with RBAC, guardrails and auditability.
+          </span>
         </a>
-        <a class="repo-card" href="https://github.com/satishkumarai/snowflake-horizon-irc" target="_blank" rel="noopener">
-          <div class="repo-title"><span>snowflake-horizon-irc</span><span>↗</span></div>
-          <div class="repo-desc">Apache Iceberg REST Catalog and Snowflake Horizon governance patterns for open lakehouse interoperability.</div>
+
+        <a class="repo-card"
+           href="https://github.com/satishkumarai/snowflake-horizon-irc"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Explore Snowflake Horizon IRC on GitHub">
+          <span class="repo-tag">ICEBERG &amp; GOVERNANCE</span>
+          <span class="repo-title">
+            <span>snowflake-horizon-irc</span>
+            <span class="repo-arrow" aria-hidden="true">↗</span>
+          </span>
+          <span class="repo-desc">
+            Apache Iceberg REST Catalog and Snowflake Horizon
+            governance patterns for open lakehouse interoperability.
+          </span>
         </a>
-        <a class="repo-card" href="https://github.com/satishkumarai/snowflake-trust-center-notifications" target="_blank" rel="noopener">
-          <div class="repo-title"><span>snowflake-trust-center-notifications</span><span>↗</span></div>
-          <div class="repo-desc">Automated security posture monitoring and alerting workflows powered by Snowflake Trust Center.</div>
+
+        <a class="repo-card"
+           href="https://github.com/satishkumarai/snowflake-trust-center-notifications"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Explore Snowflake Trust Center Notifications on GitHub">
+          <span class="repo-tag">SECURITY &amp; MONITORING</span>
+          <span class="repo-title">
+            <span>snowflake-trust-center-notifications</span>
+            <span class="repo-arrow" aria-hidden="true">↗</span>
+          </span>
+          <span class="repo-desc">
+            Automated security posture monitoring and alerting
+            workflows powered by Snowflake Trust Center.
+          </span>
         </a>
+
       </div>
+    </div>
     </div>
   </div>
 </section>
