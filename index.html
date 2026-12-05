@@ -183,6 +183,13 @@
     height:340px;
     object-fit:cover;
   }
+
+  /* Display the complete recognition letter without cropping */
+  .moment-card:nth-child(2) img{
+    height:auto;
+    max-height:none;
+    object-fit:contain;
+  }
   .moment-card figcaption{
     padding:14px 18px;
     font-size:13px;
