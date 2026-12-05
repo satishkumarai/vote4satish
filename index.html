@@ -372,7 +372,52 @@
   max-height: none;
   object-fit: contain;
 }
-\n</style>
+\n
+/* Snowflake Community congratulatory message */
+.congratulations-card {
+  grid-column: 1 / -1;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 2rem 0;
+  padding: clamp(24px, 5vw, 48px);
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  border-left: 4px solid #D4AF37;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #101c30, #17263d);
+  color: #f5f7fb;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+  text-align: left;
+}
+.congratulations-eyebrow {
+  margin-bottom: 14px;
+  color: #D4AF37;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+.congratulations-card h3 {
+  margin: 0 0 24px;
+  color: #fff;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+}
+.congratulations-card p {
+  max-width: 850px;
+  color: #e3e9f2;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+.congratulations-card .congratulations-closing {
+  margin-top: 28px;
+  margin-bottom: 8px;
+}
+.congratulations-card .congratulations-signature {
+  line-height: 1.65;
+}
+.congratulations-card .congratulations-signature strong {
+  color: #fff;
+}
+
+</style>
 </head>
 <body>
 
@@ -461,6 +506,18 @@
     The note that came with the trophy, from Elsa Mayer, Director, Community at Snowflake.
   </figcaption>
 </figure>
+
+<section class="congratulations-card" aria-label="Congratulatory message from Snowflake Community">
+  <div class="congratulations-eyebrow">A MESSAGE FROM SNOWFLAKE COMMUNITY</div>
+  <h3>A Personal Note of Recognition</h3>
+  <p>Dear Satish,</p>
+  <p>Congratulations on being named the Open Source Impact winner in APJ.</p>
+  <p>This recognition celebrates the incredible people who make our community stronger through the way they show up, share their knowledge, support others, and create meaningful impact. You stood out not only for what you've accomplished, but for the generosity, leadership, and spirit you bring to the community.</p>
+  <p>Thank you for everything you contribute and for helping make the Snowflake community what it is. We're incredibly proud to recognize you.</p>
+  <p class="congratulations-closing">With gratitude,</p>
+  <p class="congratulations-signature"><strong>Elsa Mayer</strong><br>Director, Community<br>Snowflake</p>
+</section>
+
     </div>
 
     <ol class="journey" aria-label="Journey timeline">
