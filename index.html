@@ -417,6 +417,28 @@
   color: #fff;
 }
 
+
+  /* Full-width trophy photo card */
+  .moment-card.trophy-full {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 100%;
+  }
+  .moment-card.trophy-full img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 540px;
+    object-fit: cover;
+  }
+
+  /* High-contrast selection inside dark recognition card */
+  .congratulations-card ::selection,
+  .congratulations-card::selection {
+    background: #00BFFF;
+    color: #0B2540;
+  }
+
 </style>
 </head>
 <body>
@@ -498,6 +520,14 @@
     <p class="moment-sub">The trophy arrived in December 2026. Holding it brought back September 2024, when I started Snowflake Chronicles to share what I learn along the way.</p>
 
     <div class="moment-grid">
+      <figure class="moment-card trophy-full">
+        <img src="trophy-received.jpg" width="1600" height="1200" loading="lazy" alt="Satish Kumar's Snowflake Community Awards 2026 Open Source Impact trophy beside a congratulatory letter from Elsa Mayer, Director, Community at Snowflake">
+        <figcaption>
+          <strong>2026 Open Source Impact Trophy</strong>
+          Receiving the Open Source Impact Winner trophy, Snowflake Community Awards 2026.
+        </figcaption>
+      </figure>
+
       <figure class="moment-card award-letter-full">
   <img src="award-letter.jpg" width="1200" height="1500" loading="lazy"
        alt="Congratulatory letter to Satish from Elsa Mayer, Director, Community at Snowflake, on being named the Open Source Impact winner in APJ">
