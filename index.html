@@ -264,6 +264,21 @@
     padding:12px 26px;border-radius:999px;box-shadow:0 8px 20px rgba(10,102,194,.28);}
   .engage-btn:hover{background:#084f97;}
   .engage-btn:focus-visible{outline:3px solid var(--ice);outline-offset:3px;}
+
+  .moment{padding:56px 32px;background:#F7FBFD;}
+  .moment-inner{max-width:820px;margin:0 auto;text-align:center;}
+  .moment h2{font-size:28px;font-weight:800;margin-bottom:10px;}
+  .moment-sub{font-size:15px;color:var(--ink-soft);line-height:1.7;max-width:640px;margin:0 auto 28px;}
+  .moment figure{margin:0 auto 28px;}
+  .moment figure img,.banner-fig img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #E4EEF3;}
+  .moment figcaption,.banner-fig figcaption{font-size:13px;color:var(--gray);margin-top:10px;line-height:1.5;}
+  .moment .letter-fig{max-width:380px;}
+  .journey{list-style:none;max-width:520px;margin:8px auto 0;text-align:left;border-left:3px solid var(--ice);padding-left:20px;}
+  .journey li{padding:0 0 16px;font-size:15px;color:var(--ink-soft);line-height:1.5;}
+  .journey li:last-child{padding-bottom:0;}
+  .journey strong{display:block;color:var(--ink);font-size:14px;}
+  .banner-fig{margin:0 auto 24px;max-width:820px;}
+  @media (max-width:720px){ .moment{padding:40px 20px;} .moment h2{font-size:24px;} }
 </style>
 </head>
 <body>
@@ -276,6 +291,7 @@
   <span>Snowflake Chronicles</span>
   <nav class="topnav" aria-label="Page sections">
     <a href="#story">Story</a>
+    <a href="#trophy" class="hide-sm">Trophy</a>
     <a href="#ceremony" class="hide-sm">Ceremony</a>
     <a href="#work">Work</a>
     <a href="#award" class="hide-sm">The award</a>
@@ -295,7 +311,7 @@
     <div class="role">Senior Technical Specialist · LTIMindtree</div>
   </div>
   <div class="tagline">Learn. Build. Document. Share.</div>
-  <p class="tagline-sub">200+ articles · 45+ open-source repos · 12,000+ LinkedIn followers · 600+ Medium followers</p>
+  <p class="tagline-sub">200+ articles · 45+ open-source repos · 14,000+ LinkedIn followers · 600+ Medium followers</p>
   <p class="odds">One of 18 winners from 704 nominations and 53 finalists.</p>
 
   <a href="https://snowflakechronicles.medium.com/learn-build-share-repeat-winning-the-2026-snowflake-community-award-for-open-source-impact-924f210dbcf3" class="cta" target="_blank" rel="noopener">Read the award story ↗</a>
@@ -324,11 +340,11 @@
   <div class="announce-inner">
     <h2 id="winnerHeading">The story behind the award</h2>
     <p class="announce-text">I never set out to win an award. My focus has always been on solving real engineering challenges, documenting what I learn, and sharing knowledge that others can build on. To everyone who voted, encouraged, shared and supported this work — this milestone belongs to the community too.</p>
-    <p class="announce-text">Through Snowflake Chronicles I've published 200+ technical articles on Medium covering Cortex AI, Iceberg, governance and production architecture, maintained open-source frameworks on GitHub that are built to deploy rather than just demonstrate — including a blueprint for a native Snowflake Cost Intelligence Platform — and shared weekly "Snowflake Quick Bytes" with a LinkedIn community of 12,000+ followers.</p>
+    <p class="announce-text">Through Snowflake Chronicles I've published 200+ technical articles on Medium covering Cortex AI, Iceberg, governance and production architecture, maintained open-source frameworks on GitHub that are built to deploy rather than just demonstrate — including a blueprint for a native Snowflake Cost Intelligence Platform — and shared weekly "Snowflake Quick Bytes" with a LinkedIn community of 14,000+ followers.</p>
     <div class="stat-row">
       <div class="stat-card"><div class="stat-num">200+</div><div class="stat-label">Technical articles</div></div>
       <div class="stat-card"><div class="stat-num">600+</div><div class="stat-label">Medium followers</div></div>
-      <div class="stat-card"><div class="stat-num">12,000+</div><div class="stat-label">LinkedIn followers</div></div>
+      <div class="stat-card"><div class="stat-num">14,000+</div><div class="stat-label">LinkedIn followers</div></div>
       <div class="stat-card"><div class="stat-num">45+</div><div class="stat-label">Open source repos</div></div>
     </div>
     <div class="announce-links">
@@ -338,10 +354,35 @@
   </div>
 </section>
 
+<section class="moment" id="trophy" aria-labelledby="trophyHeading">
+  <div class="moment-inner">
+    <h2 id="trophyHeading">A moment to remember</h2>
+    <p class="moment-sub">The trophy arrived in December 2026. Holding it brought back September 2024, when I started Snowflake Chronicles to share what I learn along the way.</p>
+    <figure>
+      <img src="trophy-received.jpg" width="1600" height="1200" loading="lazy" alt="Satish Kumar's Snowflake Community Awards 2026 Open Source Impact trophy beside a congratulatory letter from Elsa Mayer, Director, Community at Snowflake">
+      <figcaption>Receiving the Open Source Impact Winner trophy, Snowflake Community Awards 2026.</figcaption>
+    </figure>
+    <figure class="letter-fig">
+      <img src="award-letter.jpg" loading="lazy" alt="Congratulatory letter to Satish from Elsa Mayer, Director, Community at Snowflake, on being named the Open Source Impact winner in APJ">
+      <figcaption>The note that came with the trophy, from Elsa Mayer, Director, Community at Snowflake.</figcaption>
+    </figure>
+    <ol class="journey" aria-label="Journey timeline">
+      <li><strong>September 2024</strong>Started Snowflake Chronicles</li>
+      <li><strong>2024 to 2026</strong>Technical articles and open-source projects</li>
+      <li><strong>2026</strong>Open Source Impact Winner, APJ</li>
+      <li><strong>December 2026</strong>Received the trophy</li>
+    </ol>
+  </div>
+</section>
+
 <section class="ceremony" id="ceremony" aria-labelledby="ceremonyHeading">
   <div class="ceremony-inner">
     <h2 id="ceremonyHeading">Watch the Awards Ceremony</h2>
     <p class="ceremony-sub">The 2026 Snowflake Community Awards ceremony, courtesy of Snowflake</p>
+    <figure class="banner-fig">
+      <img src="winner-banner.jpg" loading="lazy" alt="Ceremony slide: Snowflake Community Awards, Open Source Impact Winner">
+      <figcaption>The Open Source Impact winner slide from the ceremony.</figcaption>
+    </figure>
     <div class="video-wrap">
       <button type="button" class="video-play" id="playCeremony" aria-label="Play the Snowflake Community Awards ceremony video"><span class="pbtn"><svg viewBox="0 0 24 24" fill="#0B2540" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>Play the ceremony</button>
     </div>
@@ -359,7 +400,7 @@
       <a class="logo-card tooltip-target" href="https://www.linkedin.com/in/satishkumar-snowflake/" target="_blank" rel="noopener" data-tooltip="Connect on LinkedIn">
         <div class="logo-icon li-icon"><img src="icon-linkedin.png" alt=""></div>
         <div class="logo-title">LinkedIn</div>
-        <div class="logo-desc">Weekly Snowflake Quick Bytes · 12,000+ followers</div>
+        <div class="logo-desc">Weekly Snowflake Quick Bytes · 14,000+ followers</div>
       </a>
 
       <a class="logo-card tooltip-target" href="https://medium.com/@snowflakechronicles" target="_blank" rel="noopener" data-tooltip="Read the articles on Medium">
